@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">TreinoToon</string>
+    <string name="nav_workouts">Treinos</string>
+    <string name="nav_exercises">Vídeos</string>
+    <string name="nav_progress">Progresso</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="offline_mode_badge">Modo Offline Ativo</string>
+    <string name="cloud_sync_unavailable_notice">Sincronização em nuvem (Firebase) desativada. Seus treinos são salvos offline no dispositivo e podem ser exportados via backup JSON.</string>
+    <string name="notification_channel_name">Lembretes Diários de Treino</string>
+    <string name="notification_channel_desc">Notificações diárias com mensagem motivacional e o treino do dia</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "TreinoToon",
+  "description": "Aplicativo de treinos de academia com modo offline, sincronização em nuvem, animações educativas em desenho animado, gráficos de progresso e notificações diárias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
